@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: mart_order_summary
+    description: "Ringkasan performa pengiriman per kota dan provinsi"
+    columns:
+      - name: customer_state
+        tests:
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null

@@ -1,0 +1,16 @@
+# Environment variables - JANGAN pernah di-commit!
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# dbt generated files
+dbt_project/target/
+dbt_project/logs/
+dbt_project/dbt_packages/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: int_orders_enriched
+    description: "Orders yang sudah di-join dengan customers dan ditambah kalkulasi pengiriman"
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
